@@ -1,53 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T20:01:23+00:00",
+  "updated_at": "2026-12-22T07:19:23+00:00",
   "business_map_reminded_at": "2026-11-23T08:35:30+00:00",
-  "top10_attached_on": "2026-12-21",
+  "top10_attached_on": "2026-12-22",
   "entries": [
-    {
-      "job_id": "7362083349445445939",
-      "title": "全球售卖物流履约平台产品-TikTok Shop",
-      "url": "https://jobs.bytedance.com/experienced/position/7362083349445445939/detail",
-      "source_id": "bytedance-product",
-      "source_name": "字节跳动 / TikTok · 产品类",
-      "locations": [
-        "上海"
-      ],
-      "years": 3,
-      "score": 34,
-      "hits": [
-        "TikTok Shop",
-        "履约",
-        "物流",
-        "平台"
-      ],
-      "reason": "",
-      "blocker": "",
-      "entered_at": "2026-12-15T20:01:23+00:00",
-      "over_bar": false
-    },
-    {
-      "job_id": "7698625225357658373",
-      "title": "供应链补货计划产品经理-TikTok Shop",
-      "url": "https://jobs.bytedance.com/experienced/position/7698625225357658373/detail",
-      "source_id": "bytedance-product",
-      "source_name": "字节跳动 / TikTok · 产品类",
-      "locations": [
-        "上海"
-      ],
-      "years": null,
-      "score": 33,
-      "hits": [
-        "TikTok Shop",
-        "供应链",
-        "补货",
-        "产品经理"
-      ],
-      "reason": "",
-      "blocker": "",
-      "entered_at": "2026-12-15T20:01:23+00:00",
-      "over_bar": false
-    },
     {
       "job_id": "7675928881824598325",
       "title": "商家招商入驻产品经理-TikTok Shop",
@@ -85,28 +41,6 @@
         "TikTok Shop",
         "商家",
         "经营分析",
-        "产品经理"
-      ],
-      "reason": "",
-      "blocker": "",
-      "entered_at": "2026-12-15T20:01:23+00:00",
-      "over_bar": false
-    },
-    {
-      "job_id": "7670018935556524293",
-      "title": "电商WMS自动化产品经理-TikTok Shop",
-      "url": "https://jobs.bytedance.com/experienced/position/7670018935556524293/detail",
-      "source_id": "bytedance-product",
-      "source_name": "字节跳动 / TikTok · 产品类",
-      "locations": [
-        "杭州"
-      ],
-      "years": 3,
-      "score": 28,
-      "hits": [
-        "TikTok Shop",
-        "WMS",
-        "电商",
         "产品经理"
       ],
       "reason": "",
