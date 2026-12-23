@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T07:19:23+00:00",
+  "updated_at": "2026-12-23T06:53:55+00:00",
   "business_map_reminded_at": "2026-11-23T08:35:30+00:00",
-  "top10_attached_on": "2026-12-22",
+  "top10_attached_on": "2026-12-23",
   "entries": [
     {
       "job_id": "7675928881824598325",
@@ -155,6 +155,27 @@
       "reason": "",
       "blocker": "",
       "entered_at": "2026-12-15T20:01:23+00:00",
+      "over_bar": false
+    },
+    {
+      "job_id": "7571139645931047173",
+      "title": "AI解决方案售前顾问（华南/渠道） - 创造力服务平台",
+      "url": "https://jobs.bytedance.com/experienced/position/7571139645931047173/detail",
+      "source_id": "bytedance-volcano",
+      "source_name": "字节跳动 · 火山引擎",
+      "locations": [
+        "深圳"
+      ],
+      "years": 3,
+      "score": 18,
+      "hits": [
+        "渠道",
+        "平台",
+        "解决方案"
+      ],
+      "reason": "",
+      "blocker": "",
+      "entered_at": "2026-12-23T06:53:55+00:00",
       "over_bar": false
     }
   ],
