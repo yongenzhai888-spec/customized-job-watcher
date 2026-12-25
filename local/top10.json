@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:53:55+00:00",
+  "updated_at": "2026-12-25T07:23:12+00:00",
   "business_map_reminded_at": "2026-12-24T07:03:04+00:00",
-  "top10_attached_on": "2026-12-24",
+  "top10_attached_on": "2026-12-25",
   "entries": [
     {
       "job_id": "7675928881824598325",
@@ -158,6 +158,28 @@
       "over_bar": false
     },
     {
+      "job_id": "23499",
+      "title": "「电商B端产品」商家招商入驻产品经理",
+      "url": "https://job.xiaohongshu.com/social/position/23499",
+      "source_id": "xiaohongshu-social",
+      "source_name": "小红书 · 社招（产品 / 商家 / 电商 / 供应链）",
+      "locations": [
+        "上海市"
+      ],
+      "years": null,
+      "score": 24,
+      "hits": [
+        "商家",
+        "招商",
+        "电商",
+        "产品经理"
+      ],
+      "reason": "",
+      "blocker": "",
+      "entered_at": "2026-12-25T07:23:12+00:00",
+      "over_bar": false
+    },
+    {
       "job_id": "7571139645931047173",
       "title": "AI解决方案售前顾问（华南/渠道） - 创造力服务平台",
       "url": "https://jobs.bytedance.com/experienced/position/7571139645931047173/detail",
@@ -176,6 +198,26 @@
       "reason": "",
       "blocker": "",
       "entered_at": "2026-12-23T06:53:55+00:00",
+      "over_bar": false
+    },
+    {
+      "job_id": "21686",
+      "title": "「电商B端产品」商家经营成长",
+      "url": "https://job.xiaohongshu.com/social/position/21686",
+      "source_id": "xiaohongshu-social",
+      "source_name": "小红书 · 社招（产品 / 商家 / 电商 / 供应链）",
+      "locations": [
+        "上海市"
+      ],
+      "years": null,
+      "score": 15,
+      "hits": [
+        "商家",
+        "电商"
+      ],
+      "reason": "",
+      "blocker": "",
+      "entered_at": "2026-12-25T07:23:12+00:00",
       "over_bar": false
     }
   ],
